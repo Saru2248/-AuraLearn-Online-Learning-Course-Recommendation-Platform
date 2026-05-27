@@ -19,8 +19,7 @@ const courses = [
     lessons: [
       { title: 'Introduction to HTML & CSS', duration: '20 mins' },
       { title: 'JavaScript Essentials', duration: '45 mins' },
-      { title: 'Understandin
-        g React Components', duration: '30 mins' },
+      { title: 'Understanding React Components', duration: '30 mins' },
       { title: 'React Hooks and State Management', duration: '50 mins' },
       { title: 'Integrating External REST APIs', duration: '40 mins' },
       { title: 'Deploying React Apps to Vercel', duration: '25 mins' }
