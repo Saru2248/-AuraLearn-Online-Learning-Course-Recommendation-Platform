@@ -470,7 +470,7 @@ Potential advanced upgrades:
 
 ## Sarthak Dhumal
 
-Full Stack MERN Developer | EdTech Project Builder
+
 
 ---
 
